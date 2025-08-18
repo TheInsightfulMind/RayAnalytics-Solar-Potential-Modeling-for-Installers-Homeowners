@@ -1,0 +1,60 @@
+"Table 2.2.3 Average financial year domestic standard electricity bills in for UK regions with average unit costs based on consumption of 3,400kWh/year",,,,,,,,,
+"These figures incorporate the Energy Price Guarantee from October 2022 but do not reflect payments made through the Energy Bills Support Scheme, which provided UK customers with £200 of support in 2022.",,,,,,,,,
+"Bills in this release are calculated assuming an annual consumption of 3,400 kWh and for United Kingdom.",,,,,,,,,
+Bills and unit costs reflect the prices of all suppliers and include standing charges. Figures are inclusive of VAT. ,,,,,,,,,
+"Prices are based on data from the financial year, e.g. covering April of the first year to March of the second year.",,,,,,,,,
+From 2013 onwards regional electricity prices are shown based on Public Electricity Supply (PES) region instead of selected towns and cities within that region. Table A2 in Annex A maps these selected towns and cities to the PES region that they are within.,,,,,,,,,
+Unit costs are calculated by dividing the bills shown by the relevant consumption levels. ,,,,,,,,,
+An 'r' next to a value indicates it has been revised. An 'r' in the United Kingdom row indicates that all data for that quarter has been revised.,,,,,,,,,
+p's in year column indicate provisional data.,,,,,,,,,
+Source: Department for Energy Security and Net Zero,,,,,,,,,
+"Freeze panes are turned on. To turn off freeze panes select the 'View' ribbon then 'Freeze Panes' then 'Unfreeze Panes' or use [Alt,W,F]",,,,,,,,,
+Year,Region,Credit: Unit cost (Pence per kWh),Credit: Bill (Pounds),Direct debit: Unit cost (Pence per kWh),Direct debit: Bill (Pounds) ,Prepayment: Unit cost (Pence per kWh),Prepayment: Bill (Pounds) ,Overall: Unit cost (Pence per kWh),Overall: Bill (Pounds) 
+2022/23,East Midlands,36.30,"1,234",34.13,"1,160",36.06,"1,226",34.86,"1,185"
+2022/23,Eastern,37.58,"1,278",35.37,"1,203",37.24,"1,266",36.10,"1,227"
+2022/23,London,39.63,"1,347",36.01,"1,224",37.44,"1,273",37.41,"1,272"
+2022/23,Merseyside & North Wales,41.75,"1,419",38.09,"1,295",39.27,"1,335",39.02,"1,327"
+2022/23,North East,35.97,"1,223",33.92,"1,153",35.64,"1,212",34.67,"1,179"
+2022/23,North Scotland,37.87,"1,288",35.21,"1,197",32.70,"1,112",35.29,"1,200"
+2022/23,North West,36.85,"1,253",34.76,"1,182",36.62,"1,245",35.55,"1,209"
+2022/23,Northern Ireland,25.58,870,24.50,833,25.21,857,25.05,852
+2022/23,South East,40.23,"1,368",36.75,"1,249",37.70,"1,282",37.59,"1,278"
+2022/23,South Scotland,40.77,"1,386",37.13,"1,263",37.01,"1,258",37.84,"1,287"
+2022/23,South Wales,38.43,"1,307",35.50,"1,207",33.13,"1,126",35.57,"1,209"
+2022/23,South West,39.84,"1,354",36.49,"1,241",37.15,"1,263",37.23,"1,266"
+2022/23,Southern,38.67,"1,315",35.55,"1,209",34.80,"1,183",36.13,"1,229"
+2022/23,West Midlands,37.47,"1,274",35.27,"1,199",36.82,"1,252",36.00,"1,224"
+2022/23,Yorkshire,36.73,"1,249",34.54,"1,174",36.72,"1,249",35.41,"1,204"
+2022/23,United Kingdom,37.96,"1,291",35.37,"1,203",35.99,"1,224",36.04,"1,225"
+2023/24,East Midlands,36.72,"1,248",35.30,"1,200",33.08,"1,125",35.26,"1,199"
+2023/24,Eastern,37.43,"1,273",35.97,"1,223",33.96,"1,155",36.03,"1,225"
+2023/24,London,37.40,"1,272",35.73,"1,215",34.16,"1,162",35.88,"1,220"
+2023/24,Merseyside & North Wales,39.57,"1,345",38.26,"1,301",35.65,"1,212",37.95,"1,290"
+2023/24,North East,37.08,"1,261",36.02,"1,225",32.73,"1,113",35.64,"1,212"
+2023/24,North Scotland,38.12,"1,296",35.93,"1,221",34.85,"1,185",36.12,"1,228"
+2023/24,North West,37.42,"1,272",35.61,"1,211",33.39,"1,135",35.56,"1,209"
+2023/24,Northern Ireland,32.23,"1,096",34.11,"1,160",32.73,"1,113",33.32,"1,133"
+2023/24,South East,37.85,"1,287",36.08,"1,227",34.02,"1,157",36.18,"1,230"
+2023/24,South Scotland,39.75,"1,352",36.70,"1,248",34.22,"1,163",36.77,"1,250"
+2023/24,South Wales,37.90,"1,288",36.04,"1,225",34.33,"1,167",36.05,"1,226"
+2023/24,South West,37.89,"1,288",36.22,"1,232",34.30,"1,166",36.26,"1,233"
+2023/24,Southern,37.89,"1,288",35.87,"1,220",34.09,"1,159",36.00,"1,224"
+2023/24,West Midlands,37.48,"1,274",35.92,"1,221",33.80,"1,149",35.86,"1,219"
+2023/24,Yorkshire,36.73,"1,249",35.56,"1,209",33.02,"1,123",35.36,"1,202"
+2023/24,United Kingdom,37.53,"1,276",35.97,"1,223",33.83,"1,150",35.92,"1,221"
+2024/25,East Midlands,31.06,"1,056",29.95,"1,018",27.46,934,29.85,"1,015"
+2024/25,Eastern,32.00,"1,088",30.72,"1,045",28.62,973,30.74,"1,045"
+2024/25,London,31.24,"1,062",30.14,"1,025",28.55,971,30.11,"1,024"
+2024/25,Merseyside & North Wales,33.75,"1,148",32.83,"1,116",29.95,"1,018",32.47,"1,104"
+2024/25,North East,31.96,"1,087",30.95,"1,052",27.19,924,30.57,"1,039"
+2024/25,North Scotland,32.68,"1,111",31.38,"1,067",29.75,"1,012",31.34,"1,066"
+2024/25,North West,31.48,"1,070",30.46,"1,036",27.93,950,30.26,"1,029"
+2024/25,Northern Ireland,31.09,"1,057",30.54,"1,038",35.59,"1,210",30.75,"1,045"
+2024/25,South East,32.85,"1,117",31.19,"1,060",29.02,987,31.24,"1,062"
+2024/25,South Scotland,31.70,"1,078",30.90,"1,051",28.07,954,30.57,"1,039"
+2024/25,South Wales,32.49,"1,105",31.03,"1,055",29.12,990,30.95,"1,052"
+2024/25,South West,32.70,"1,112",31.22,"1,061",29.18,992,31.21,"1,061"
+2024/25,Southern,32.80,"1,115",31.18,"1,060",29.28,995,31.23,"1,062"
+2024/25,West Midlands,32.06,"1,090",30.69,"1,044",28.21,959,30.58,"1,040"
+2024/25,Yorkshire,31.86,"1,083",30.74,"1,045",27.81,946,30.52,"1,038"
+2024/25,United Kingdom,32.03,"1,089",30.86,"1,049",28.50,969,30.76,"1,046"
